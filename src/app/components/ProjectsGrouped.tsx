@@ -57,7 +57,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
         'Jerarquía de contenido clara · Navegación simplificada · Diseño responsive',
         'Clear content hierarchy · Simplified navigation · Responsive design'
       ),
-      imageUrl: 'https://ezink.com/muestra/pf/pemf.jpg',
+      imageUrl: '/Portfolio/assets/pf/pemf.jpg',
       url: 'https://pemfcamati.com/'
     },
     {
@@ -72,7 +72,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
         'Arquitectura de contenido escalable · Tipografía legible · Carga optimizada',
         'Scalable content architecture · Readable typography · Optimized loading performance'
       ),
-      imageUrl: 'https://ezink.com/muestra/pf/stmald.jpg',
+      imageUrl: '/Portfolio/assets/pf/stmald.jpg',
       url: 'https://santotomealdia.com.ar/'
     },
     {
@@ -87,7 +87,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
         'Organización de información educativa · Accesibilidad mejorada · Diseño mobile-first',
         'Educational content organization · Improved accessibility · Mobile-first design'
       ),
-      imageUrl: 'https://ezink.com/muestra/pf/pautasso.jpg',
+      imageUrl: '/Portfolio/assets/pf/pautasso.jpg',
       url: 'https://jardinmargaritaadepautasso.com.ar/'
     },
     {
@@ -102,7 +102,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
         'Arquitectura de servicios clara · Jerarquía visual profesional · Llamadas a acción efectivas',
         'Clear service architecture · Professional visual hierarchy · Effective call-to-actions'
       ),
-      imageUrl: 'https://ezink.com/muestra/pf/delta.jpg',
+      imageUrl: '/Portfolio/assets/pf/delta.jpg',
       url: 'https://grupodelta.com.ar/'
     },
     {
@@ -117,7 +117,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
         'Flujo de conversión optimizado · Jerarquía visual clara · Diseño persuasivo',
         'Optimized conversion flow · Clear visual hierarchy · Persuasive design'
       ),
-      imageUrl: 'https://ezink.com/muestra/pf/genacol.jpg'
+      imageUrl: '/Portfolio/assets/pf/genacol.jpg'
     },
     {
       title: 'GPS Turismo',
@@ -131,7 +131,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
         'Organización de ofertas turísticas · Búsqueda simplificada · Diseño responsive',
         'Organization of tourism offerings · Simplified navigation · Responsive design'
       ),
-      imageUrl: 'https://ezink.com/muestra/pf/gps.jpg',
+      imageUrl: '/Portfolio/assets/pf/gps.jpg',
       url: 'https://gpsturismo.com.ar/'
     }
   ];

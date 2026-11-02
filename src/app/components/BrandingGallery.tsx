@@ -5,12 +5,12 @@ export function BrandingGallery() {
   const { t } = useLanguage();
 
   const brandingImages = [
-    'https://ezink.com/muestra/pf/l-opinafe.jpg',
-    'https://ezink.com/muestra/pf/l-jauchen.jpg',
-    'https://ezink.com/muestra/pf/l-ezink.jpg',
-    'https://ezink.com/muestra/pf/l-aquieventos.jpg',
-    'https://ezink.com/muestra/pf/l-adiario.jpg',
-    'https://ezink.com/muestra/pf/l-30dn.jpg'
+    '/Portfolio/assets/pf/l-opinafe.jpg',
+    '/Portfolio/assets/pf/l-jauchen.jpg',
+    '/Portfolio/assets/pf/l-ezink.jpg',
+    '/Portfolio/assets/pf/l-aquieventos.jpg',
+    '/Portfolio/assets/pf/l-adiario.jpg',
+    '/Portfolio/assets/pf/l-30dn.jpg'
   ];
 
   return (

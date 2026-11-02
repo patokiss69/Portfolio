@@ -5,9 +5,9 @@ export function SocialMediaGallery() {
   const { t } = useLanguage();
 
   const socialMediaImages = [
-    'https://ezink.com/muestra/pf/r-varios.jpg',
-    'https://ezink.com/muestra/pf/r-tour.jpg',
-    'https://ezink.com/muestra/pf/r-monacal.jpg'
+    '/Portfolio/assets/pf/r-varios.jpg',
+    '/Portfolio/assets/pf/r-tour.jpg',
+    '/Portfolio/assets/pf/r-monacal.jpg'
   ];
 
   return (

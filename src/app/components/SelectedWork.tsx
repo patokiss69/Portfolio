@@ -38,7 +38,7 @@ export function SelectedWork() {
         'Professional website design focused on building trust and explaining complex medical technology in an accessible way.'
       ),
       tags: [t('Diseño Web', 'Web Design'), 'UX/UI', t('Salud', 'Health')],
-      imageUrl: 'https://ezink.com/muestra/pf/pemf.jpg'
+      imageUrl: '/Portfolio/assets/pf/pemf.jpg'
     },
     {
       title: 'Santo Tomé al Día',
@@ -47,7 +47,7 @@ export function SelectedWork() {
         'News portal redesign aimed at improving user retention, mobile readability, and ad space optimization.'
       ),
       tags: [t('Diseño Web', 'Web Design'), t('Editorial', 'Editorial'), 'UX/UI'],
-      imageUrl: 'https://ezink.com/muestra/pf/stmald.jpg',
+      imageUrl: '/Portfolio/assets/pf/stmald.jpg',
       url: 'https://santotomealdia.com.ar/'
     },
     {
@@ -57,7 +57,7 @@ export function SelectedWork() {
         'Institutional platform development to centralize communication between the school and families, facilitating access to vital information.'
       ),
       tags: [t('Instituciones Educativas', 'Educational Institutions'), t('Educación', 'Education'), 'UX/UI'],
-      imageUrl: 'https://ezink.com/muestra/pf/pautasso.jpg',
+      imageUrl: '/Portfolio/assets/pf/pautasso.jpg',
       url: 'https://jardinmargaritaadepautasso.com.ar/'
     },
     {
@@ -67,7 +67,7 @@ export function SelectedWork() {
         'Corporate digital presence creation designed to capture B2B leads and convey authority in the security sector.'
       ),
       tags: [t('Empresa', 'Corporate'), t('Seguridad', 'Security'), 'UX/UI', t('Diseño Web', 'Web Design')],
-      imageUrl: 'https://ezink.com/muestra/pf/delta.jpg',
+      imageUrl: '/Portfolio/assets/pf/delta.jpg',
       url: 'https://grupodelta.com.ar/'
     },
     {
@@ -77,7 +77,7 @@ export function SelectedWork() {
         'E-commerce experience optimization to reduce purchase friction and educate customers about medicinal products.'
       ),
       tags: ['Ecommerce', t('Catálogo', 'Catalog'), 'UX/UI'],
-      imageUrl: 'https://ezink.com/muestra/pf/genacol.jpg'
+      imageUrl: '/Portfolio/assets/pf/genacol.jpg'
     },
     {
       title: 'GPS Turismo',
@@ -86,7 +86,7 @@ export function SelectedWork() {
         'Digital transformation of a travel agency through a navigation system that simplifies finding and booking multiple destinations.'
       ),
       tags: [t('Turismo', 'Tourism'), t('Catálogo', 'Catalog'), 'UX/UI', t('Diseño Web', 'Web Design')],
-      imageUrl: 'https://ezink.com/muestra/pf/gps.jpg',
+      imageUrl: '/Portfolio/assets/pf/gps.jpg',
       url: 'https://gpsturismo.com.ar/'
     }
   ];

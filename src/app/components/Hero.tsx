@@ -70,7 +70,7 @@ export function Hero({ onViewWork, onContact }: HeroProps) {
           <div className="lg:col-span-5 hidden lg:block">
             <div className="aspect-square rounded-3xl overflow-hidden bg-gradient-to-br from-neutral-100 to-neutral-200 p-4">
               <ImageWithFallback
-                src="https://ezink.com/muestra/pf/pato.jpg"
+                src="/Portfolio/assets/pf/pato.jpg"
                 alt="Patricio Funes"
                 className="w-full h-full object-cover rounded-2xl"
               />
