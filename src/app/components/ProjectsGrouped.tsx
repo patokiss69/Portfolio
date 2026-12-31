@@ -170,7 +170,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-white/10 space-y-3">
+                <div className="hidden md:block pt-4 border-t border-white/10 space-y-3">
                   <p className="text-sm uppercase text-neutral-400">{t('Trabajo', 'Work')}</p>
                   <ul className="space-y-2">
                     {(language === 'es' ? highlightProject.workEs : highlightProject.workEn).map((item) => (
@@ -182,7 +182,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
                   </ul>
                 </div>
 
-                <div className="pt-4 border-t border-white/10 space-y-3">
+                <div className="hidden md:block pt-4 border-t border-white/10 space-y-3">
                   <p className="text-sm uppercase text-neutral-400">{t('Impacto', 'Impact')}</p>
                   <ul className="space-y-2">
                     {(language === 'es' ? highlightProject.impactEs : highlightProject.impactEn).map((item) => (
