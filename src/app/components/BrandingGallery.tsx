@@ -13,6 +13,15 @@ export function BrandingGallery() {
     '/Portfolio/assets/pf/l-30dn.jpg'
   ];
 
+  const brandingAlts = [
+    t('Logo de OpinaFe', 'OpinaFe logo'),
+    t('Logo de Jauchen & Asociados, abogados', 'Jauchen & Asociados law firm logo'),
+    t('Logo de Ezink', 'Ezink logo'),
+    t('Logo de Aquí Eventos', 'Aquí Eventos logo'),
+    t('Logo de Adiario', 'Adiario logo'),
+    t('Logo de 30 Días de Noticias', '30 Días de Noticias logo')
+  ];
+
   return (
     <section className="py-20 px-8 lg:px-16 bg-neutral-50">
       <div className="max-w-[1440px] mx-auto">
@@ -39,7 +48,7 @@ export function BrandingGallery() {
             >
               <ImageWithFallback
                 src={image}
-                alt={`Brand identity ${index + 1}`}
+                alt={brandingAlts[index]}
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-contain mix-blend-multiply opacity-80 hover:opacity-100 transition-opacity"

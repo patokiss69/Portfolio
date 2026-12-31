@@ -10,6 +10,12 @@ export function SocialMediaGallery() {
     '/Portfolio/assets/pf/r-monacal.jpg'
   ];
 
+  const socialAlts = [
+    t('Piezas para redes: saludo del Día de la Madre, noticia de 30 Días de Noticias, testimonio de una clienta y show de Chamarras Negras', 'Social posts: Mother\'s Day greeting, 30 Días de Noticias news item, customer testimonial and a Chamarras Negras concert'),
+    t('Piezas para redes de Tour con Amigos: viajes a Villa Carlos Paz, Capital Federal y Temaikèn, Buenos Aires y Granja Los Juanes', 'Tour con Amigos social posts: trips to Villa Carlos Paz, Buenos Aires and Temaikèn, and Granja Los Juanes'),
+    t('Piezas para redes de Monacal: mermelada de arándano, tradición y saludo de Pascua', 'Monacal social posts: blueberry jam, tradition and Easter greeting')
+  ];
+
   return (
     <section className="py-20 px-8 lg:px-16 bg-white">
       <div className="max-w-[1440px] mx-auto">
@@ -30,7 +36,7 @@ export function SocialMediaGallery() {
             >
               <ImageWithFallback
                 src={image}
-                alt={`Social media design ${index + 1}`}
+                alt={socialAlts[index]}
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-cover"

@@ -11,6 +11,7 @@ import { About } from './components/About';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { FundsWinCaseStudy } from './components/FundsWinCaseStudy';
+import { SkipLink } from './components/SkipLink';
 import { LanguageProvider } from './hooks/useLanguage';
 
 export default function App() {
@@ -25,7 +26,7 @@ export default function App() {
 
       window.scrollTo({
         top: offsetPosition,
-        behavior: 'smooth'
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
       });
     }
   };
@@ -33,7 +34,9 @@ export default function App() {
   return (
     <LanguageProvider>
       <div className="min-h-screen bg-white">
+        <SkipLink />
         <Navigation />
+        <main id="main" tabIndex={-1}>
         <Hero
           onViewWork={() => scrollToSection('work')}
           onContact={() => scrollToSection('contact')}
@@ -46,6 +49,7 @@ export default function App() {
         <HowIWork />
         <About />
         <Contact />
+        </main>
         <Footer />
 
         {caseStudyOpen && (

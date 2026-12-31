@@ -22,7 +22,7 @@ export function AvailableForWork({ onContact }: AvailableForWorkProps) {
   ];
 
   return (
-    <section id="available" className="py-20 px-8 lg:px-16 bg-neutral-900 text-white">
+    <section id="available" className="on-dark py-20 px-8 lg:px-16 bg-neutral-900 text-white">
       <div className="max-w-[1440px] mx-auto">
         <div className="max-w-4xl mx-auto text-center space-y-12">
           <div className="space-y-6">

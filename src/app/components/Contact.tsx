@@ -1,8 +1,24 @@
+import { useEffect, type SyntheticEvent } from 'react';
 import { Mail, Linkedin, ExternalLink, ArrowRight, Phone, MessageCircle } from 'lucide-react';
 import { useLanguage } from '../hooks/useLanguage';
 
 export function Contact() {
   const { t } = useLanguage();
+
+  // Escape oculta los tooltips hasta que el puntero o el foco salgan
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      document
+        .querySelectorAll('#contact a.group')
+        .forEach((a) => a.setAttribute('data-tooltip-off', ''));
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
+  const restoreTooltip = (e: SyntheticEvent<HTMLElement>) =>
+    e.currentTarget.removeAttribute('data-tooltip-off');
 
   return (
     <section id="contact" className="py-20 px-8 lg:px-16">
@@ -40,12 +56,14 @@ export function Contact() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={t('¿Charlamos por WhatsApp?', 'Shall we chat on WhatsApp?')}
-                className="group relative self-center w-14 h-14 rounded-full border-2 border-neutral-900 text-neutral-900 flex items-center justify-center hover:bg-neutral-900 hover:text-white transition-all"
+                onMouseLeave={restoreTooltip}
+              onBlur={restoreTooltip}
+              className="group relative self-center w-14 h-14 rounded-full border-2 border-neutral-900 text-neutral-900 flex items-center justify-center hover:bg-neutral-900 hover:text-white transition-all"
               >
                 <MessageCircle className="w-7 h-7" />
                 <span
                   role="tooltip"
-                  className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-3 whitespace-nowrap rounded-full bg-neutral-900 px-3 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
+                  className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-3 whitespace-nowrap rounded-full bg-neutral-900 px-3 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 group-data-[tooltip-off]:opacity-0!"
                 >
                   {t('¿Charlamos por WhatsApp?', 'Shall we chat on WhatsApp?')}
                 </span>
@@ -83,11 +101,13 @@ export function Contact() {
               href="https://www.linkedin.com/in/patriciofunes"
               target="_blank"
               rel="noopener noreferrer"
+              onMouseLeave={restoreTooltip}
+              onBlur={restoreTooltip}
               className="group relative w-12 h-12 rounded-full border border-neutral-200 flex items-center justify-center hover:bg-neutral-900 hover:text-white hover:border-neutral-900 transition-all"
               aria-label={t('Ver mi perfil de LinkedIn', 'View my LinkedIn profile')}
             >
               <Linkedin className="w-5 h-5" />
-              <span role="tooltip" className="pointer-events-none absolute bottom-full left-0 mb-3 whitespace-nowrap rounded-full bg-neutral-900 px-3 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+              <span role="tooltip" className="pointer-events-none absolute bottom-full left-0 mb-3 whitespace-nowrap rounded-full bg-neutral-900 px-3 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 group-data-[tooltip-off]:opacity-0!">
                 {t('Ver mi perfil de LinkedIn', 'View my LinkedIn profile')}
               </span>
             </a>
@@ -95,11 +115,13 @@ export function Contact() {
               href="https://ezink.com"
               target="_blank"
               rel="noopener noreferrer"
+              onMouseLeave={restoreTooltip}
+              onBlur={restoreTooltip}
               className="group relative w-12 h-12 rounded-full border border-neutral-200 flex items-center justify-center hover:bg-neutral-900 hover:text-white hover:border-neutral-900 transition-all"
               aria-label={t('Ver más trabajos en EZINK', 'More work on EZINK')}
             >
               <ExternalLink className="w-5 h-5" />
-              <span role="tooltip" className="pointer-events-none absolute bottom-full left-0 mb-3 whitespace-nowrap rounded-full bg-neutral-900 px-3 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+              <span role="tooltip" className="pointer-events-none absolute bottom-full left-0 mb-3 whitespace-nowrap rounded-full bg-neutral-900 px-3 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 group-data-[tooltip-off]:opacity-0!">
                 {t('Ver más trabajos en EZINK', 'More work on EZINK')}
               </span>
             </a>

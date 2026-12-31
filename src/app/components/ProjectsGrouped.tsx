@@ -147,7 +147,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
         </div>
 
         {/* Featured Case — FundsWin */}
-        <div className="bg-gradient-to-br from-neutral-900 to-neutral-800 rounded-3xl overflow-hidden">
+        <div className="on-dark bg-gradient-to-br from-neutral-900 to-neutral-800 rounded-3xl overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-0">
             <div className="p-12 lg:p-16 flex flex-col justify-center text-white space-y-8">
 
