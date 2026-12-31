@@ -53,6 +53,45 @@ const SECTIONS = [
   },
 ];
 
+const POST_SOLUTION_SECTIONS = [
+  {
+    id: 'process',
+    titleEs: 'Proceso',
+    titleEn: 'Process',
+    contentEs:
+      'Discovery e investigación, análisis de requerimientos, arquitectura de información, flujos de usuario, wireframes, prototipos, testing y validación, e iteración.',
+    contentEn:
+      'Discovery and research, requirements analysis, information architecture, user flows, wireframes, prototyping, testing and validation, and iteration.',
+  },
+  {
+    id: 'design-system',
+    titleEs: 'Sistema de diseño',
+    titleEn: 'Design system',
+    contentEs:
+      'Un sistema de diseño unificado para múltiples productos: componentes, variantes, patrones, tokens y estilos, documentación, guías y librerías de Figma. También revisé su implementación con developers para mantener la consistencia entre diseño y producción.',
+    contentEn:
+      'A unified design system across multiple products: components, variants, patterns, tokens and styles, documentation, guidelines and Figma libraries. I also reviewed its implementation with developers to keep design and production consistent.',
+  },
+  {
+    id: 'ai',
+    titleEs: 'Cómo usé la IA',
+    titleEn: 'How I used AI',
+    contentEs:
+      'Usé IA para investigación, ideación y prototipado, con Figma Make y Google AI Studio. La IA no lograba generar un sistema de componentes consistente en todo el ecosistema. Para resolverlo creé AIES, un agente de ingeniería con IA, que me permitió tomar la gobernanza de todo el ecosistema. Así generé el mismo sistema de componentes en todas sus partes, además de documentación útil para el resto del equipo, principalmente developers. Esto agilizó el proceso.',
+    contentEn:
+      'I used AI for research, ideation and prototyping, with Figma Make and Google AI Studio. The AI could not generate a consistent component system across the whole ecosystem. To solve this, I created AIES, an AI engineering agent, which gave me governance over the entire ecosystem. With it I generated the same component system across all of it, along with useful documentation for the rest of the team, mainly developers. This sped up the process.',
+  },
+  {
+    id: 'scope',
+    titleEs: 'Alcance',
+    titleEn: 'Scope',
+    contentEs:
+      'Un producto multilingüe disponible en 5 idiomas, pensado para todo el mercado de la Unión Europea.',
+    contentEn:
+      'A multilingual product available in 5 languages, built for the entire EU market.',
+  },
+];
+
 const APPROACH_ITEMS_ES = [
   'Estructurar flujos de usuario entre herramientas',
   'Definir patrones de interacción consistentes',
@@ -214,6 +253,21 @@ export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
             )}
           </p>
         </div>
+
+        {/* Process, Design system, AI, Scope */}
+        {POST_SOLUTION_SECTIONS.map((section) => (
+          <div key={section.id} className="space-y-4">
+            <p className="text-xs uppercase tracking-widest text-neutral-400">
+              {t(section.titleEs, section.titleEn)}
+            </p>
+            <h2 className="text-2xl font-semibold tracking-tight">
+              {t(section.titleEs, section.titleEn)}
+            </h2>
+            <p className="text-base text-neutral-600 leading-relaxed max-w-prose">
+              {t(section.contentEs, section.contentEn)}
+            </p>
+          </div>
+        ))}
 
         {/* Impact */}
         <div className="space-y-4 pb-4 border-b border-neutral-100">

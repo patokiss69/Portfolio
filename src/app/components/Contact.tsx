@@ -56,7 +56,7 @@ export function Contact() {
           {/* Social links */}
           <div className="flex items-center gap-4 pt-4 border-t border-neutral-100">
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/patriciofunes"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-full border border-neutral-200 flex items-center justify-center hover:bg-neutral-900 hover:text-white hover:border-neutral-900 transition-all"
@@ -65,11 +65,11 @@ export function Contact() {
               <Linkedin className="w-4 h-4" />
             </a>
             <a
-              href="https://behance.net"
+              href="https://ezink.com"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-full border border-neutral-200 flex items-center justify-center hover:bg-neutral-900 hover:text-white hover:border-neutral-900 transition-all"
-              aria-label="Behance"
+              aria-label="EZINK"
             >
               <ExternalLink className="w-4 h-4" />
             </a>
