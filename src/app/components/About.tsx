@@ -12,7 +12,7 @@ export function About() {
             <p className="text-sm uppercase text-neutral-500">
               {t('Perfil', 'Profile')}
             </p>
-            <h2 className="text-5xl lg:text-6xl font-semibold">
+            <h2 className="text-4xl lg:text-5xl font-semibold">
               {t('Sobre mí', 'About Me')}
             </h2>
           </div>

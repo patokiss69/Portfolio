@@ -29,7 +29,7 @@ export function BrandingGallery() {
           <p className="text-sm uppercase text-neutral-500 mb-2">
             {t('Identidad Visual', 'Visual Identity')}
           </p>
-          <h2 className="text-3xl lg:text-4xl font-semibold mb-4">
+          <h2 className="text-4xl lg:text-5xl font-semibold mb-4">
             {t('Identidad de Marca', 'Brand Identity')}
           </h2>
           <p className="text-neutral-600 max-w-2xl">

@@ -141,7 +141,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
       <div className="max-w-[1440px] mx-auto space-y-16">
         {/* Header */}
         <div className="space-y-4">
-          <h2 className="text-5xl lg:text-6xl font-semibold">
+          <h2 className="text-4xl lg:text-5xl font-semibold">
             {t('Proyectos seleccionados', 'Selected Projects')}
           </h2>
         </div>

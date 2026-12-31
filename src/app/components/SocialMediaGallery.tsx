@@ -23,7 +23,7 @@ export function SocialMediaGallery() {
           <p className="text-sm uppercase text-neutral-500 mb-4">
             {t('Marketing Digital', 'Digital Marketing')}
           </p>
-          <h2 className="text-5xl lg:text-6xl font-semibold">
+          <h2 className="text-4xl lg:text-5xl font-semibold">
             {t('Diseño de Redes Sociales', 'Social Media Design')}
           </h2>
         </div>

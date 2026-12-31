@@ -26,7 +26,7 @@ export function AvailableForWork({ onContact }: AvailableForWorkProps) {
       <div className="max-w-[1440px] mx-auto">
         <div className="max-w-4xl mx-auto text-center space-y-12">
           <div className="space-y-6">
-            <h2 className="text-5xl lg:text-6xl font-semibold">
+            <h2 className="text-4xl lg:text-5xl font-semibold">
               {t('Disponible para trabajo remoto', 'Available for Remote Work')}
             </h2>
             <p className="text-xl text-neutral-300 leading-relaxed">
