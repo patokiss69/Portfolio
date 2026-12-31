@@ -14,7 +14,7 @@ export function BrandingGallery() {
   ];
 
   return (
-    <section className="py-24 px-8 lg:px-16 bg-neutral-50">
+    <section className="py-20 px-8 lg:px-16 bg-neutral-50">
       <div className="max-w-[1440px] mx-auto">
         <div className="mb-12">
           <p className="text-sm uppercase text-neutral-500 mb-2">

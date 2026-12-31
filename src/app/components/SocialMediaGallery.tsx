@@ -11,7 +11,7 @@ export function SocialMediaGallery() {
   ];
 
   return (
-    <section className="py-24 px-8 lg:px-16 bg-white">
+    <section className="py-20 px-8 lg:px-16 bg-white">
       <div className="max-w-[1440px] mx-auto">
         <div className="mb-12">
           <p className="text-sm uppercase text-neutral-500 mb-4">

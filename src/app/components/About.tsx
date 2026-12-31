@@ -5,9 +5,9 @@ export function About() {
   const { t } = useLanguage();
 
   return (
-    <section id="about" className="py-24 px-8 lg:px-16 bg-neutral-50">
+    <section id="about" className="py-20 px-8 lg:px-16 bg-neutral-50">
       <div className="max-w-[1440px] mx-auto">
-        <div className="max-w-4xl mx-auto space-y-12">
+        <div className="max-w-3xl mx-auto space-y-12">
           <div className="space-y-6">
             <p className="text-sm uppercase text-neutral-500">
               {t('Perfil', 'Profile')}

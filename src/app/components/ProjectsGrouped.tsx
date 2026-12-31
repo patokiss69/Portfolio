@@ -137,7 +137,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
   ];
 
   return (
-    <section id="work" className="py-24 px-8 lg:px-16">
+    <section id="work" className="py-20 px-8 lg:px-16">
       <div className="max-w-[1440px] mx-auto space-y-16">
         {/* Header */}
         <div className="space-y-4">

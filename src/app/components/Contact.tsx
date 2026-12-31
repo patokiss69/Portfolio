@@ -5,9 +5,9 @@ export function Contact() {
   const { t } = useLanguage();
 
   return (
-    <section id="contact" className="py-24 px-8 lg:px-16">
+    <section id="contact" className="py-20 px-8 lg:px-16">
       <div className="max-w-[1440px] mx-auto">
-        <div className="max-w-3xl mx-auto space-y-16">
+        <div className="max-w-3xl mx-auto space-y-12">
 
           {/* Closing statement */}
           <div className="space-y-6">
@@ -40,7 +40,7 @@ export function Contact() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={t('¿Charlamos por WhatsApp?', 'Shall we chat on WhatsApp?')}
-                className="group relative self-center w-14 h-14 rounded-full border border-neutral-300 text-neutral-900 flex items-center justify-center hover:border-neutral-900 transition-all"
+                className="group relative self-center w-14 h-14 rounded-full border-2 border-neutral-900 text-neutral-900 flex items-center justify-center hover:bg-neutral-900 hover:text-white transition-all"
               >
                 <MessageCircle className="w-7 h-7" />
                 <span
@@ -83,19 +83,25 @@ export function Contact() {
               href="https://www.linkedin.com/in/patriciofunes"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full border border-neutral-200 flex items-center justify-center hover:bg-neutral-900 hover:text-white hover:border-neutral-900 transition-all"
-              aria-label="LinkedIn"
+              className="group relative w-12 h-12 rounded-full border border-neutral-200 flex items-center justify-center hover:bg-neutral-900 hover:text-white hover:border-neutral-900 transition-all"
+              aria-label={t('Ver mi perfil de LinkedIn', 'View my LinkedIn profile')}
             >
-              <Linkedin className="w-4 h-4" />
+              <Linkedin className="w-5 h-5" />
+              <span role="tooltip" className="pointer-events-none absolute bottom-full left-0 mb-3 whitespace-nowrap rounded-full bg-neutral-900 px-3 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+                {t('Ver mi perfil de LinkedIn', 'View my LinkedIn profile')}
+              </span>
             </a>
             <a
               href="https://ezink.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full border border-neutral-200 flex items-center justify-center hover:bg-neutral-900 hover:text-white hover:border-neutral-900 transition-all"
-              aria-label="EZINK"
+              className="group relative w-12 h-12 rounded-full border border-neutral-200 flex items-center justify-center hover:bg-neutral-900 hover:text-white hover:border-neutral-900 transition-all"
+              aria-label={t('Ver más trabajos en EZINK', 'More work on EZINK')}
             >
-              <ExternalLink className="w-4 h-4" />
+              <ExternalLink className="w-5 h-5" />
+              <span role="tooltip" className="pointer-events-none absolute bottom-full left-0 mb-3 whitespace-nowrap rounded-full bg-neutral-900 px-3 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+                {t('Ver más trabajos en EZINK', 'More work on EZINK')}
+              </span>
             </a>
           </div>
 

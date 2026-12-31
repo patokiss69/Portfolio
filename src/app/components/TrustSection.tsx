@@ -28,7 +28,7 @@ export function TrustSection() {
   ];
 
   return (
-    <section className="py-24 px-8 lg:px-16 bg-neutral-50">
+    <section className="py-20 px-8 lg:px-16 bg-neutral-50">
       <div className="max-w-[1440px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
           {strengths.map((strength, index) => (

@@ -165,7 +165,7 @@ export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
     >
       {/* Sticky header */}
       <div className="sticky top-0 z-10 bg-white/90 backdrop-blur-md border-b border-neutral-200">
-        <div className="max-w-[1440px] mx-auto px-8 lg:px-16 h-16 flex items-center justify-between">
+        <div className="max-w-[860px] mx-auto px-8 lg:px-0 h-16 flex items-center justify-between">
           <div className="flex items-center gap-4">
             <button
               onClick={onClose}
@@ -187,7 +187,7 @@ export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
       </div>
 
       {/* Content */}
-      <div className="max-w-[860px] mx-auto px-8 lg:px-0 py-14 space-y-14">
+      <div className="max-w-[860px] mx-auto px-8 lg:px-0 py-12 space-y-12">
 
         {/* Hero */}
         <div className="space-y-6">
