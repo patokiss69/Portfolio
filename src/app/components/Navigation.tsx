@@ -46,6 +46,14 @@ export function Navigation() {
             PF
           </button>
 
+          <button
+            onClick={() => setLanguage(language === 'es' ? 'en' : 'es')}
+            className="md:hidden flex items-center gap-2 px-4 py-2 border border-neutral-300 rounded-full hover:bg-neutral-100 transition-colors text-sm"
+          >
+            <Languages className="w-4 h-4" />
+            {language === 'es' ? 'EN' : 'ES'}
+          </button>
+
           <div className="hidden md:flex items-center gap-8">
             <button
               onClick={() => scrollToSection('work')}
