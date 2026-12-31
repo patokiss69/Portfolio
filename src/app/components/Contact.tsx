@@ -70,17 +70,17 @@ export function Contact() {
               </a>
             </div>
 
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2">
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-0 md:gap-y-2 pt-2">
               <a
                 href="mailto:patokiss2007@gmail.com"
-                className="inline-flex items-center gap-2 text-sm text-neutral-500 hover:text-neutral-900 transition-colors"
+                className="inline-flex items-center gap-2 min-h-11 md:min-h-0 text-sm text-neutral-500 hover:text-neutral-900 transition-colors"
               >
                 <Mail className="w-4 h-4" />
                 patokiss2007@gmail.com
               </a>
               <a
                 href="tel:+5493426301582"
-                className="inline-flex items-center gap-2 text-sm text-neutral-500 hover:text-neutral-900 transition-colors"
+                className="inline-flex items-center gap-2 min-h-11 md:min-h-0 text-sm text-neutral-500 hover:text-neutral-900 transition-colors"
               >
                 <Phone className="w-4 h-4" />
                 +54 9 342 630-1582
