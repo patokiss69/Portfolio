@@ -32,7 +32,7 @@ export function Hero({ onViewWork, onContact }: HeroProps) {
                 <p className="text-xl lg:text-2xl font-medium text-neutral-900">
                   Patricio Funes
                 </p>
-                <h1 className="text-5xl lg:text-6xl xl:text-7xl font-semibold tracking-tight leading-none">
+                <h1 className="text-5xl lg:text-6xl xl:text-7xl font-semibold leading-none">
                   {t('UX/UI Lead & Diseñador de Producto', 'UX/UI Lead & Product Designer')}
                 </h1>
                 <p className="text-xl lg:text-2xl text-neutral-600 max-w-2xl leading-relaxed">
@@ -67,7 +67,7 @@ export function Hero({ onViewWork, onContact }: HeroProps) {
             </div>
           </div>
 
-          <div className="lg:col-span-5 hidden lg:block">
+          <div className="lg:col-span-5 w-full max-w-[240px] lg:max-w-none">
             <div className="aspect-square rounded-3xl overflow-hidden bg-gradient-to-br from-neutral-100 to-neutral-200 p-4">
               <ImageWithFallback
                 src="/Portfolio/assets/pf/pato.jpg"

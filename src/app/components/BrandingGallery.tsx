@@ -14,13 +14,13 @@ export function BrandingGallery() {
   ];
 
   return (
-    <section className="py-32 px-8 lg:px-16 bg-neutral-50">
+    <section className="py-24 px-8 lg:px-16 bg-neutral-50">
       <div className="max-w-[1440px] mx-auto">
         <div className="mb-12">
-          <p className="text-sm uppercase tracking-wider text-neutral-500 mb-2">
+          <p className="text-sm uppercase text-neutral-500 mb-2">
             {t('Identidad Visual', 'Visual Identity')}
           </p>
-          <h2 className="text-3xl lg:text-4xl font-semibold tracking-tight mb-4">
+          <h2 className="text-3xl lg:text-4xl font-semibold mb-4">
             {t('Identidad de Marca', 'Brand Identity')}
           </h2>
           <p className="text-neutral-600 max-w-2xl">
@@ -40,6 +40,8 @@ export function BrandingGallery() {
               <ImageWithFallback
                 src={image}
                 alt={`Brand identity ${index + 1}`}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-contain mix-blend-multiply opacity-80 hover:opacity-100 transition-opacity"
               />
             </div>

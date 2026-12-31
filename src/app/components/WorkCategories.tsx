@@ -40,13 +40,13 @@ export function WorkCategories() {
   ];
 
   return (
-    <section id="categories" className="py-32 px-8 lg:px-16 bg-neutral-50">
+    <section id="categories" className="py-24 px-8 lg:px-16 bg-neutral-50">
       <div className="max-w-[1440px] mx-auto">
-        <div className="mb-16">
-          <p className="text-sm uppercase tracking-wider text-neutral-500 mb-4">
+        <div className="mb-12">
+          <p className="text-sm uppercase text-neutral-500 mb-4">
             {t('Categorías', 'Categories')}
           </p>
-          <h2 className="text-5xl lg:text-6xl font-semibold tracking-tight">
+          <h2 className="text-5xl lg:text-6xl font-semibold">
             {t('Áreas de Trabajo', 'Work Categories')}
           </h2>
         </div>

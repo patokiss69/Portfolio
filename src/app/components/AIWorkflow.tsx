@@ -13,7 +13,7 @@ export function AIWorkflow() {
               <Sparkles className="w-8 h-8 text-[var(--bs-magenta,#D81B60)]" />
             </div>
             <div className="space-y-6">
-              <h2 className="text-3xl lg:text-4xl font-semibold tracking-tight">
+              <h2 className="text-3xl lg:text-4xl font-semibold">
                 {t('IA y flujo de diseño moderno', 'AI & Modern Design Workflow')}
               </h2>
               <div className="space-y-4 text-xl lg:text-2xl text-neutral-600 leading-relaxed font-light">

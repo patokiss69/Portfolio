@@ -92,19 +92,19 @@ export function SelectedWork() {
   ];
 
   return (
-    <section id="work" className="py-32 px-8 lg:px-16 bg-white">
+    <section id="work" className="py-24 px-8 lg:px-16 bg-white">
       <div className="max-w-[1440px] mx-auto">
-        <div className="mb-16">
-          <p className="text-sm uppercase tracking-wider text-neutral-500 mb-4">
+        <div className="mb-12">
+          <p className="text-sm uppercase text-neutral-500 mb-4">
             {t('Portafolio', 'Portfolio')}
           </p>
-          <h2 className="text-5xl lg:text-6xl font-semibold tracking-tight">
+          <h2 className="text-5xl lg:text-6xl font-semibold">
             {t('Trabajos Destacados', 'Selected Work')}
           </h2>
         </div>
 
         {/* Featured Project */}
-        <div className="mb-20">
+        <div className="mb-12">
           <div className="bg-neutral-50 rounded-3xl overflow-hidden">
             <div className="grid grid-cols-1 lg:grid-cols-2">
               <div className="aspect-[4/3] lg:aspect-auto relative overflow-hidden">
@@ -115,7 +115,7 @@ export function SelectedWork() {
                 />
               </div>
               <div className="p-8 lg:p-12 flex flex-col justify-center">
-                <p className="text-sm uppercase tracking-wider text-neutral-500 mb-4">
+                <p className="text-sm uppercase text-neutral-500 mb-4">
                   {t('Proyecto Destacado', 'Featured Project')}
                 </p>
                 <h3 className="text-4xl lg:text-5xl font-medium mb-4">
@@ -128,7 +128,7 @@ export function SelectedWork() {
                   {t(highlightProject.descriptionEs, highlightProject.descriptionEn)}
                 </p>
                 <div className="mb-8">
-                  <h4 className="text-sm font-semibold uppercase tracking-wider text-neutral-900 mb-3">
+                  <h4 className="text-sm font-semibold uppercase text-neutral-900 mb-3">
                     {t('Mi rol', 'My Role')}
                   </h4>
                   <ul className="space-y-2">

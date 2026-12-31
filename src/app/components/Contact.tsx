@@ -1,17 +1,17 @@
-import { Mail, Linkedin, ExternalLink, ArrowRight } from 'lucide-react';
+import { Mail, Linkedin, ExternalLink, ArrowRight, Phone, MessageCircle } from 'lucide-react';
 import { useLanguage } from '../hooks/useLanguage';
 
 export function Contact() {
   const { t } = useLanguage();
 
   return (
-    <section id="contact" className="py-32 px-8 lg:px-16">
+    <section id="contact" className="py-24 px-8 lg:px-16">
       <div className="max-w-[1440px] mx-auto">
         <div className="max-w-3xl mx-auto space-y-16">
 
           {/* Closing statement */}
           <div className="space-y-6">
-            <h2 className="text-4xl lg:text-5xl font-semibold tracking-tight leading-tight">
+            <h2 className="text-4xl lg:text-5xl font-semibold leading-tight">
               {t(
                 'Construyamos mejores experiencias digitales.',
                 "Let's build better digital experiences."
@@ -27,25 +27,49 @@ export function Contact() {
 
           {/* Primary CTA */}
           <div className="space-y-8">
-            <a
-              href="mailto:patokiss2007@gmail.com"
-              className="inline-flex items-center gap-3 px-8 py-4 bg-neutral-900 text-white rounded-full hover:bg-neutral-800 transition-all group text-base font-medium"
-            >
-              {t('Contactar', 'Get in Touch')}
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-            </a>
-
-            <div className="flex items-center gap-2 pt-2">
+            <div className="flex flex-wrap gap-4">
               <a
                 href="mailto:patokiss2007@gmail.com"
-                className="inline-flex items-center gap-2 text-sm text-neutral-400 hover:text-neutral-900 transition-colors"
+                className="inline-flex items-center gap-3 px-8 py-4 bg-neutral-900 text-white rounded-full hover:bg-neutral-800 transition-all group text-base font-medium"
+              >
+                {t('Contactar', 'Get in Touch')}
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </a>
+              <a
+                href="https://wa.me/5493426301582"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={t('¿Charlamos por WhatsApp?', 'Shall we chat on WhatsApp?')}
+                className="group relative self-center w-14 h-14 rounded-full border border-neutral-300 text-neutral-900 flex items-center justify-center hover:border-neutral-900 transition-all"
+              >
+                <MessageCircle className="w-7 h-7" />
+                <span
+                  role="tooltip"
+                  className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-3 whitespace-nowrap rounded-full bg-neutral-900 px-3 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
+                >
+                  {t('¿Charlamos por WhatsApp?', 'Shall we chat on WhatsApp?')}
+                </span>
+              </a>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2">
+              <a
+                href="mailto:patokiss2007@gmail.com"
+                className="inline-flex items-center gap-2 text-sm text-neutral-500 hover:text-neutral-900 transition-colors"
               >
                 <Mail className="w-4 h-4" />
                 patokiss2007@gmail.com
               </a>
+              <a
+                href="tel:+5493426301582"
+                className="inline-flex items-center gap-2 text-sm text-neutral-500 hover:text-neutral-900 transition-colors"
+              >
+                <Phone className="w-4 h-4" />
+                +54 9 342 630-1582
+              </a>
             </div>
 
-            <p className="text-xs text-neutral-400">
+            <p className="text-xs text-neutral-500">
               {t(
                 'Responde habitualmente dentro de 24–48 horas.',
                 'Typically responds within 24–48 hours.'

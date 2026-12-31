@@ -75,13 +75,13 @@ export function Experience() {
   ];
 
   return (
-    <section id="experience" className="py-32 px-8 lg:px-16 bg-white">
+    <section id="experience" className="py-24 px-8 lg:px-16 bg-white">
       <div className="max-w-[1200px] mx-auto">
-        <div className="mb-16">
-          <p className="text-sm uppercase tracking-wider text-neutral-500 mb-4">
+        <div className="mb-12">
+          <p className="text-sm uppercase text-neutral-500 mb-4">
             {t('Carrera', 'Career')}
           </p>
-          <h2 className="text-5xl lg:text-6xl font-semibold tracking-tight">
+          <h2 className="text-5xl lg:text-6xl font-semibold">
             {t('Experiencia', 'Experience')}
           </h2>
         </div>
@@ -103,9 +103,9 @@ export function Experience() {
                     </h3>
                     <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 text-neutral-600">
                       <p className="text-lg font-medium">{exp.company}</p>
-                      <span className="hidden sm:inline text-neutral-400">·</span>
+                      <span className="hidden sm:inline text-neutral-500">·</span>
                       <p className="text-sm">{exp.location}</p>
-                      <span className="hidden sm:inline text-neutral-400">·</span>
+                      <span className="hidden sm:inline text-neutral-500">·</span>
                       <span className="text-sm text-neutral-500">{exp.period}</span>
                     </div>
                   </div>

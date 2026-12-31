@@ -35,7 +35,7 @@ export function WhatICanHelpWith() {
       <div className="max-w-[1440px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24">
           <div className="lg:col-span-5 space-y-6">
-            <h2 className="text-4xl lg:text-5xl font-semibold tracking-tight">
+            <h2 className="text-4xl lg:text-5xl font-semibold">
               {t('En qué puedo ayudarte', 'What I Can Help With')}
             </h2>
             <p className="text-xl text-neutral-600 leading-relaxed max-w-lg">

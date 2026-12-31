@@ -137,11 +137,11 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
   ];
 
   return (
-    <section id="work" className="py-32 px-8 lg:px-16">
-      <div className="max-w-[1440px] mx-auto space-y-24">
+    <section id="work" className="py-24 px-8 lg:px-16">
+      <div className="max-w-[1440px] mx-auto space-y-16">
         {/* Header */}
         <div className="space-y-4">
-          <h2 className="text-5xl lg:text-6xl font-semibold tracking-tight">
+          <h2 className="text-5xl lg:text-6xl font-semibold">
             {t('Proyectos seleccionados', 'Selected Projects')}
           </h2>
         </div>
@@ -157,21 +157,21 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
                 </h3>
 
                 <div className="space-y-1">
-                  <p className="text-sm uppercase tracking-wider text-neutral-400">{t('Contexto', 'Context')}</p>
+                  <p className="text-sm uppercase text-neutral-400">{t('Contexto', 'Context')}</p>
                   <p className="text-base text-neutral-300">
                     {t(highlightProject.contextEs, highlightProject.contextEn)}
                   </p>
                 </div>
 
                 <div className="space-y-1">
-                  <p className="text-sm uppercase tracking-wider text-neutral-400">{t('Rol', 'Role')}</p>
+                  <p className="text-sm uppercase text-neutral-400">{t('Rol', 'Role')}</p>
                   <p className="text-base text-neutral-300">
                     {t(highlightProject.roleEs, highlightProject.roleEn)}
                   </p>
                 </div>
 
                 <div className="pt-4 border-t border-white/10 space-y-3">
-                  <p className="text-sm uppercase tracking-wider text-neutral-400">{t('Trabajo', 'Work')}</p>
+                  <p className="text-sm uppercase text-neutral-400">{t('Trabajo', 'Work')}</p>
                   <ul className="space-y-2">
                     {(language === 'es' ? highlightProject.workEs : highlightProject.workEn).map((item) => (
                       <li key={item} className="flex items-start gap-2 text-neutral-300 text-base">
@@ -183,7 +183,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
                 </div>
 
                 <div className="pt-4 border-t border-white/10 space-y-3">
-                  <p className="text-sm uppercase tracking-wider text-neutral-400">{t('Impacto', 'Impact')}</p>
+                  <p className="text-sm uppercase text-neutral-400">{t('Impacto', 'Impact')}</p>
                   <ul className="space-y-2">
                     {(language === 'es' ? highlightProject.impactEs : highlightProject.impactEn).map((item) => (
                       <li key={item} className="flex items-start gap-2 text-neutral-300 text-base">
@@ -207,6 +207,8 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
               <img
                 src={highlightProject.imageUrl}
                 alt="FundsWin"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -216,7 +218,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
         {/* Digital Products & Platforms */}
         {digitalProducts.length > 0 && (
           <div className="space-y-12">
-            <h3 className="text-3xl lg:text-4xl font-semibold tracking-tight">
+            <h3 className="text-3xl lg:text-4xl font-semibold">
               {t('Productos Digitales y Plataformas', 'Digital Products & Platforms')}
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -238,7 +240,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
 
         {/* Websites & Marketing */}
         <div className="space-y-12">
-          <h3 className="text-3xl lg:text-4xl font-semibold tracking-tight">
+          <h3 className="text-3xl lg:text-4xl font-semibold">
             {t('Sitios Web y Marketing', 'Websites & Marketing')}
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

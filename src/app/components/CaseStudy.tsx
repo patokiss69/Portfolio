@@ -4,15 +4,15 @@ export function CaseStudy() {
   const { t } = useLanguage();
 
   return (
-    <section className="py-32 px-8 lg:px-16 bg-neutral-50">
+    <section className="py-24 px-8 lg:px-16 bg-neutral-50">
       <div className="max-w-[1200px] mx-auto">
-        <div className="space-y-24">
+        <div className="space-y-16">
           {/* Header */}
           <div className="space-y-6">
-            <p className="text-sm uppercase tracking-wider text-neutral-500">
+            <p className="text-sm uppercase text-neutral-500">
               {t('Plantilla de Caso de Estudio', 'Case Study Template')}
             </p>
-            <h2 className="text-5xl lg:text-6xl font-semibold tracking-tight">
+            <h2 className="text-5xl lg:text-6xl font-semibold">
               {t('Análisis Profundo de Proyecto', 'Project Deep Dive')}
             </h2>
             <p className="text-xl text-neutral-600 max-w-3xl">

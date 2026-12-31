@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { X, ArrowUpRight } from 'lucide-react';
 import { useLanguage } from '../hooks/useLanguage';
 
@@ -109,6 +109,34 @@ const APPROACH_ITEMS_EN = [
 export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
   const { t, language } = useLanguage();
 
+  const dialogRef = useRef<HTMLDivElement>(null);
+
+  // Keep keyboard focus inside the dialog and give it back on close
+  useEffect(() => {
+    const previous = document.activeElement as HTMLElement | null;
+    const dialog = dialogRef.current!;
+    dialog.focus();
+    const trap = (e: KeyboardEvent) => {
+      if (e.key !== 'Tab') return;
+      const items = dialog.querySelectorAll<HTMLElement>('a[href], button');
+      const first = items[0];
+      const last = items[items.length - 1];
+      const current = document.activeElement;
+      if (e.shiftKey && (current === first || current === dialog)) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && current === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
+    dialog.addEventListener('keydown', trap);
+    return () => {
+      dialog.removeEventListener('keydown', trap);
+      previous?.focus({ preventScroll: true });
+    };
+  }, []);
+
   // Lock body scroll while open
   useEffect(() => {
     document.body.style.overflow = 'hidden';
@@ -127,7 +155,14 @@ export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
   }, [onClose]);
 
   return (
-    <div className="fixed inset-0 z-[100] bg-white overflow-y-auto">
+    <div
+      ref={dialogRef}
+      role="dialog"
+      aria-modal="true"
+      aria-label="FundsWin"
+      tabIndex={-1}
+      className="fixed inset-0 z-[100] bg-white overflow-y-auto outline-none"
+    >
       {/* Sticky header */}
       <div className="sticky top-0 z-10 bg-white/90 backdrop-blur-md border-b border-neutral-200">
         <div className="max-w-[1440px] mx-auto px-8 lg:px-16 h-16 flex items-center justify-between">
@@ -152,14 +187,14 @@ export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
       </div>
 
       {/* Content */}
-      <div className="max-w-[860px] mx-auto px-8 lg:px-0 py-20 space-y-24">
+      <div className="max-w-[860px] mx-auto px-8 lg:px-0 py-14 space-y-14">
 
         {/* Hero */}
         <div className="space-y-6">
-          <p className="text-sm uppercase tracking-widest text-neutral-400">
+          <p className="text-sm uppercase text-neutral-500">
             {t('Caso de estudio', 'Case Study')}
           </p>
-          <h1 className="text-5xl lg:text-6xl font-semibold tracking-tight leading-tight">
+          <h1 className="text-5xl lg:text-6xl font-semibold leading-tight">
             FundsWin
           </h1>
           <p className="text-xl text-neutral-500 leading-relaxed max-w-xl">
@@ -172,19 +207,19 @@ export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
           {/* Meta strip */}
           <div className="flex flex-wrap gap-x-12 gap-y-4 pt-4 border-t border-neutral-100">
             <div>
-              <p className="text-xs uppercase tracking-wider text-neutral-400 mb-1">{t('Rol', 'Role')}</p>
+              <p className="text-xs uppercase text-neutral-500 mb-1">{t('Rol', 'Role')}</p>
               <p className="text-sm font-medium text-neutral-800">
                 {t('UX/UI Lead — Diseñador único', 'UX/UI Lead — Sole designer')}
               </p>
             </div>
             <div>
-              <p className="text-xs uppercase tracking-wider text-neutral-400 mb-1">{t('Área', 'Area')}</p>
+              <p className="text-xs uppercase text-neutral-500 mb-1">{t('Área', 'Area')}</p>
               <p className="text-sm font-medium text-neutral-800">
                 {t('Product Design · Design System · UX', 'Product Design · Design System · UX')}
               </p>
             </div>
             <div>
-              <p className="text-xs uppercase tracking-wider text-neutral-400 mb-1">{t('Plataforma', 'Platform')}</p>
+              <p className="text-xs uppercase text-neutral-500 mb-1">{t('Plataforma', 'Platform')}</p>
               <a
                 href="https://fundswin.ai"
                 target="_blank"
@@ -200,10 +235,10 @@ export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
         {/* Sections: Overview, Context, Problem, Role */}
         {SECTIONS.map((section) => (
           <div key={section.id} className="space-y-4">
-            <p className="text-xs uppercase tracking-widest text-neutral-400">
+            <p className="text-xs uppercase text-neutral-500">
               {t(section.labelEs, section.labelEn)}
             </p>
-            <h2 className="text-2xl font-semibold tracking-tight">
+            <h2 className="text-2xl font-semibold">
               {t(section.titleEs, section.titleEn)}
             </h2>
             <p className="text-base text-neutral-600 leading-relaxed max-w-prose">
@@ -215,10 +250,10 @@ export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
         {/* Approach */}
         <div className="space-y-6">
           <div className="space-y-4">
-            <p className="text-xs uppercase tracking-widest text-neutral-400">
+            <p className="text-xs uppercase text-neutral-500">
               {t('Enfoque', 'Approach')}
             </p>
-            <h2 className="text-2xl font-semibold tracking-tight">
+            <h2 className="text-2xl font-semibold">
               {t('Enfoque', 'Approach')}
             </h2>
             <p className="text-base text-neutral-600 leading-relaxed max-w-prose">
@@ -240,10 +275,10 @@ export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
 
         {/* Solution */}
         <div className="space-y-4">
-          <p className="text-xs uppercase tracking-widest text-neutral-400">
+          <p className="text-xs uppercase text-neutral-500">
             {t('Solución', 'Solution')}
           </p>
-          <h2 className="text-2xl font-semibold tracking-tight">
+          <h2 className="text-2xl font-semibold">
             {t('Solución', 'Solution')}
           </h2>
           <p className="text-base text-neutral-600 leading-relaxed max-w-prose">
@@ -257,10 +292,10 @@ export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
         {/* Process, Design system, AI, Scope */}
         {POST_SOLUTION_SECTIONS.map((section) => (
           <div key={section.id} className="space-y-4">
-            <p className="text-xs uppercase tracking-widest text-neutral-400">
+            <p className="text-xs uppercase text-neutral-500">
               {t(section.titleEs, section.titleEn)}
             </p>
-            <h2 className="text-2xl font-semibold tracking-tight">
+            <h2 className="text-2xl font-semibold">
               {t(section.titleEs, section.titleEn)}
             </h2>
             <p className="text-base text-neutral-600 leading-relaxed max-w-prose">
@@ -271,10 +306,10 @@ export function FundsWinCaseStudy({ onClose }: FundsWinCaseStudyProps) {
 
         {/* Impact */}
         <div className="space-y-4 pb-4 border-b border-neutral-100">
-          <p className="text-xs uppercase tracking-widest text-neutral-400">
+          <p className="text-xs uppercase text-neutral-500">
             {t('Impacto', 'Impact')}
           </p>
-          <h2 className="text-2xl font-semibold tracking-tight">
+          <h2 className="text-2xl font-semibold">
             {t('Impacto', 'Impact')}
           </h2>
           <p className="text-base text-neutral-600 leading-relaxed max-w-prose">

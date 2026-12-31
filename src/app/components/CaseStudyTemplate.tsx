@@ -72,14 +72,14 @@ export function CaseStudyTemplate({ projectTitle, sections }: CaseStudyTemplateP
   const displaySections = sections || defaultSections;
 
   return (
-    <section className="py-32 px-8 lg:px-16 bg-white">
+    <section className="py-24 px-8 lg:px-16 bg-white">
       <div className="max-w-[1200px] mx-auto">
         {projectTitle && (
-          <div className="mb-16">
-            <p className="text-sm uppercase tracking-wider text-neutral-500 mb-4">
+          <div className="mb-12">
+            <p className="text-sm uppercase text-neutral-500 mb-4">
               {t('Caso de Estudio', 'Case Study')}
             </p>
-            <h1 className="text-5xl lg:text-6xl font-medium tracking-tight">
+            <h1 className="text-5xl lg:text-6xl font-medium">
               {projectTitle}
             </h1>
           </div>

@@ -15,8 +15,8 @@ export function Footer() {
           </p>
           <p className="text-sm text-neutral-500">
             {t(
-              'Diseñador UX/UI Senior · Diseño de Producto · Diseño Web',
-              'Senior UX/UI Designer · Product Design · Web Design'
+              'UX/UI Lead · Diseño de Producto · Diseño Web',
+              'UX/UI Lead · Product Design · Web Design'
             )}
           </p>
         </div>

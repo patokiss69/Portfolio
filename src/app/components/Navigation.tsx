@@ -1,10 +1,11 @@
 import { useState, useEffect } from 'react';
 import { useLanguage } from '../hooks/useLanguage';
-import { Languages } from 'lucide-react';
+import { Languages, Menu, X } from 'lucide-react';
 
 export function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
   const { language, setLanguage, t } = useLanguage();
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -32,7 +33,9 @@ export function Navigation() {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
+        menuOpen
+          ? 'bg-white border-b border-neutral-200'
+          : isScrolled
           ? 'bg-white/80 backdrop-blur-md border-b border-neutral-200'
           : 'bg-transparent'
       }`}
@@ -46,6 +49,7 @@ export function Navigation() {
             PF
           </button>
 
+          <div className="md:hidden flex items-center gap-3">
           <button
             onClick={() => setLanguage(language === 'es' ? 'en' : 'es')}
             className="md:hidden flex items-center gap-2 px-4 py-2 border border-neutral-300 rounded-full hover:bg-neutral-100 transition-colors text-sm"
@@ -53,6 +57,15 @@ export function Navigation() {
             <Languages className="w-4 h-4" />
             {language === 'es' ? 'EN' : 'ES'}
           </button>
+          <button
+            onClick={() => setMenuOpen(!menuOpen)}
+            aria-expanded={menuOpen}
+            aria-label={menuOpen ? t('Cerrar menú', 'Close menu') : t('Abrir menú', 'Open menu')}
+            className="w-11 h-11 flex items-center justify-center rounded-full border border-neutral-300"
+          >
+            {menuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+          </button>
+          </div>
 
           <div className="hidden md:flex items-center gap-8">
             <button
@@ -88,6 +101,19 @@ export function Navigation() {
             </button>
           </div>
         </div>
+        {menuOpen && (
+          <div className="md:hidden flex flex-col pb-4">
+            {[['work', t('Proyectos', 'Projects')], ['available', t('Disponibilidad', 'Availability')], ['about', t('Acerca', 'About')], ['contact', t('Contacto', 'Contact')]].map(([id, label]) => (
+              <button
+                key={id}
+                onClick={() => { setMenuOpen(false); scrollToSection(id); }}
+                className="py-3 text-left text-base text-neutral-700"
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        )}
       </div>
     </nav>
   );
