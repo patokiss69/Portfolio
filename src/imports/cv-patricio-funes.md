@@ -350,7 +350,7 @@ Instituto de Lenguas Extranjeras Almirante Brown
 # Languages / Idiomas
 
 Spanish — Native
-English — Intermediate
+English — B2+ (certified)
 
 ---
 

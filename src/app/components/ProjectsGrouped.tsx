@@ -14,7 +14,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
     imageUrl: '/Portfolio/assets/fundswin-mockup.jpg',
     sectionTitleEs: 'Caso destacado — FundsWin',
     sectionTitleEn: 'Featured Case — FundsWin',
-    contextEs: 'Plataforma de soluciones digitales enfocadas en financiamiento público.',
+    contextEs: 'Ecosistema digital enfocado en soluciones de financiamiento público.',
     contextEn: 'Digital ecosystem focused on public funding solutions.',
     roleEs: 'Único diseñador UX/UI responsable del diseño completo del producto.',
     roleEn: 'Sole UX/UI designer responsible for the full product design.',
@@ -93,7 +93,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
     {
       title: 'Grupo Delta Seguridad',
       description: t(
-        'Transmití confianza y profesionalismo para empresa de seguridad mediante presentación clara de servicios y credenciales.',
+        'Transmití confianza y profesionalismo para una empresa de seguridad mediante presentación clara de servicios y credenciales.',
         'Designed a website to convey trust and professionalism through clear presentation of services and credentials.'
       ),
       type: t('Diseño Web', 'Web Design'),
@@ -108,7 +108,7 @@ export function ProjectsGrouped({ onOpenCaseStudy }: ProjectsGroupedProps) {
     {
       title: 'Genacol',
       description: t(
-        'Diseñé landing page enfocada en conversión con presentación clara del producto y beneficios clave.',
+        'Diseñé una landing page enfocada en conversión con presentación clara del producto y beneficios clave.',
         'Designed a conversion-focused landing page with clear product presentation and key benefit communication.'
       ),
       type: t('Landing Page', 'Landing Page'),

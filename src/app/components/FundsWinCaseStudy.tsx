@@ -9,9 +9,9 @@ interface FundsWinCaseStudyProps {
 const SECTIONS = [
   {
     id: 'overview',
-    labelEs: 'Overview',
+    labelEs: 'Resumen',
     labelEn: 'Overview',
-    titleEs: 'Overview',
+    titleEs: 'Resumen',
     titleEn: 'Overview',
     contentEs:
       'FundsWin es un ecosistema digital enfocado en soluciones de financiamiento público, compuesto por múltiples herramientas que deben funcionar como una plataforma unificada.',

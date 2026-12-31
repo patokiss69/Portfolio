@@ -10,7 +10,7 @@ export function About() {
         <div className="max-w-4xl mx-auto space-y-12">
           <div className="space-y-6">
             <p className="text-sm uppercase tracking-wider text-neutral-500">
-              {t('Sobre mí', 'About Me')}
+              {t('Perfil', 'Profile')}
             </p>
             <h2 className="text-5xl lg:text-6xl font-semibold tracking-tight">
               {t('Sobre mí', 'About Me')}

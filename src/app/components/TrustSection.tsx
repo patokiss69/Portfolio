@@ -22,8 +22,8 @@ export function TrustSection() {
       es: 'Sólidas habilidades en UX, diseño web y visual'
     },
     {
-      en: 'Fluent Spanish — professional English',
-      es: 'Español nativo — inglés profesional'
+      en: 'Native Spanish — certified B2+ English',
+      es: 'Español nativo — inglés B2+ certificado'
     }
   ];
 

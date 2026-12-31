@@ -37,7 +37,7 @@ export function Hero({ onViewWork, onContact }: HeroProps) {
                 </h1>
                 <p className="text-xl lg:text-2xl text-neutral-600 max-w-2xl leading-relaxed">
                   {t(
-                    'Diseño experiencias digitales escalables, sistemas de diseño y workflows con IA para productos y plataformas digitales.',
+                    'Diseño experiencias digitales escalables, sistemas de diseño y flujos de trabajo con IA para productos y plataformas digitales.',
                     'I design scalable digital experiences, design systems, and AI-driven workflows for digital products and platforms.'
                   )}
                 </p>

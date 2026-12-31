@@ -19,7 +19,7 @@ export function Contact() {
             </h2>
             <p className="text-base lg:text-lg text-neutral-500 leading-relaxed max-w-xl">
               {t(
-                'Disponible para UX/UI, diseño de producto, sistemas de diseño y workflows digitales con IA.',
+                'Disponible para UX/UI, diseño de producto, sistemas de diseño y flujos de trabajo digitales con IA.',
                 "I'm available for UX/UI, product design, design systems, and AI-enhanced digital workflows."
               )}
             </p>
